@@ -1,0 +1,23 @@
+/* Уменьшение толщины трека (линии) */
+.range-slider {
+    height: 4px; /* сделает трек тоньше */
+}
+
+/* Цвет трека ДО ползунка */
+.range-slider .range-slider__track {
+    background-color: #ccc; /* светло-серый фон, замени при необходимости */
+}
+
+/* Цвет активного трека ПОСЛЕ ползунка */
+.range-slider .range-slider__range {
+    background-color: #4caf50; /* зеленый, замени на свой цвет */
+}
+
+/* Размер и цвет ползунка */
+.range-slider .range-slider__thumb {
+    width: 14px;           /* ширина ползунка */
+    height: 14px;          /* высота ползунка */
+    background-color: #4caf50; /* цвет ползунка */
+    border-radius: 50%;    /* сделать круглым */
+    border: none;          /* убрать границу, если есть */
+}

@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+}
+/* Уменьшение толщины трека (линии) */
+.range-slider {
+    height: 4px !important;
+    max-width: 200px !important;
+}
+
+div[style*="position: absolute"] {
+    z-index: 999 !important;
+}
+.gm-style div { z-index: auto !important; }
+
+/* Цвет трека ДО ползунка */
+.range-slider .range-slider__track {
+    background-color: #ccc !important; /* светло-серый фон, замени при необходимости */
+}
+
+/* Цвет активного трека ПОСЛЕ ползунка */
+.range-slider .range-slider__range {
+    background-color: rgba(139, 92, 246, 0.5) !important;
+    /* зеленый, замени на свой цвет */
+}
+
+/* Размер и цвет ползунка */
+.range-slider .range-slider__thumb {
+    width: 14px !important;           /* ширина ползунка */
+    height: 14px !important;          /* высота ползунка */
+    max-width: 14px !important;
+    background-color: rgba(139, 92, 246) !important; /* цвет ползунка */
+    border-radius: 50% !important;    /* сделать круглым */
+    border: none !important;          /* убрать границу, если есть */
+}
